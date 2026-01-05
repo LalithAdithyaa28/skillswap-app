@@ -1,16 +1,16 @@
-# skillswap_app
+# SkillSwap App
 
-A new Flutter project.
+Mobile application for discovering and exchanging skills.
 
-## Getting Started
+## Features
+- Login authentication
+- Skill listing and creation
+- Favorites
+- Skill requests
+- Dark mode
 
-This project is a starting point for a Flutter application.
+## Setup
 
-A few resources to get you started if this is your first Flutter project:
+flutter pub get  
+flutter run
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
